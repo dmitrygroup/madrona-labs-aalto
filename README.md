@@ -123,3 +123,4 @@ MIDI learn depends on your DAW's mapping features. Assign controllers through th
 Madrona Labs Aalto is a product of Madrona Labs. Windows, VST3, and DAW names are trademarks of their respective owners. Feature sets and preset behavior can change between Aalto releases.
 
 <!-- m:4d16636bb2 -->
+
